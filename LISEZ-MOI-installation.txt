@@ -1,0 +1,20 @@
+CAVT — CONSTAT CONTRADICTOIRE DE FIN DE CHANTIER (PTNE)
+
+Contenu du pack :
+- index.html : application web
+- template-page-1.jpg et template-page-2.jpg : pages de fond du constat fourni
+- logo-cavt.png et icônes : identité de l'application
+- manifest-fin-chantier.webmanifest : installation PWA
+- sw.js : cache applicatif
+- .assetsignore : fichiers à exclure des assets Cloudflare
+- _headers : en-têtes HTTP
+
+DEPLOIEMENT CLOUDFLARE WORKERS BUILDS
+Nom de projet suggéré : cavt-fin-chantier-ptne
+Commande de build : laisser vide
+Commande de déploiement :
+npx wrangler deploy --assets ./ --name cavt-fin-chantier-ptne --compatibility-date 2026-12-01
+
+Le pack doit être envoyé à la racine d'un dépôt GitHub dédié. Conserver les deux fichiers template-page-*.jpg à côté de index.html.
+
+L'application reprend le document source sur deux pages. Les photos, si elles sont ajoutées, sont intégrées en annexe photographique après les deux pages du modèle. La génération PDF est locale au navigateur ; aucune donnée n'est envoyée à un serveur par cette version.
